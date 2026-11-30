@@ -1,0 +1,21 @@
+## Interface: 16001
+## AllowLoadGameType: camelot
+## Title: Forever Pixels: Macro Vault Pro
+## Notes: Browse every macro you own, inject them onto your bars, and run the client's own tools like /fstack.
+## Author: Bear Pixel Media
+## Version: 1.0.3.124
+## SavedVariables: MacroVaultProDB
+## SavedVariablesPerCharacter: MacroVaultProCharacterDB
+## IconTexture: Interface\AddOns\ForeverPixels\Media\Logo
+## Dependencies: ForeverPixels
+## X-ForeverPixels-API: 1
+## X-ForeverPixels-LegacyModule: 1
+
+Core.lua
+PressRuntime.lua
+GSEBridge.lua
+Library.lua
+ClassPresets.lua
+Skin.lua
+UI.lua
+Suite.lua

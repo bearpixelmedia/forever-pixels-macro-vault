@@ -1,0 +1,14 @@
+## Interface: 16001
+## AllowLoadGameType: camelot
+## Title: Forever Pixels
+## IconTexture: Interface\AddOns\ForeverPixels\Media\Logo
+## Notes: Shared dashboard, settings, and profiles for Forever Pixels addons.
+## Author: Bear Pixel Media
+## Version: 0.1.1
+## SavedVariables: ForeverPixelsDB
+## Dependencies: Polestar
+
+Core.lua
+UI.lua
+DesignDemo.lua
+Polestar.lua
