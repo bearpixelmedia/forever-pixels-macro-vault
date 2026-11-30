@@ -8,6 +8,7 @@
 ## SavedVariablesPerCharacter: MacroVaultProCharacterDB
 ## IconTexture: Interface\AddOns\ForeverPixels\Media\Logo
 ## Dependencies: ForeverPixels
+## Group: ForeverPixels
 ## X-ForeverPixels-API: 1
 ## X-ForeverPixels-LegacyModule: 1
 
